@@ -7,7 +7,7 @@
    This is NOT a secret — it is only the public web-app address.
    No Paystack key or password ever goes in this file.
    ============================================================ */
-window.CNS_APPS_SCRIPT_EXEC = "PASTE_MEMBERSHIP_APPS_SCRIPT_EXEC_URL_HERE";
+window.CNS_APPS_SCRIPT_EXEC = "https://script.google.com/macros/s/AKfycbxDFCcwZY3Yhh6ao4qGEF8AQobJDNYs5BPzFYrsRVCxa9J4THvxkrEgNVY1jYLhquj_xA/exec";
 
 /* Wire it into both member pages. A ?post= value in a link still wins,
    so the engine's e-mailed acknowledgement links keep working as-is. */
